@@ -1,0 +1,57 @@
+.candies{
+    width: 90%;
+    margin: 30px;
+    margin-left: 30px;
+    margin-right: 20px;
+}
+.candies-heading{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.candies-heading p{
+    font-weight: 600;
+    cursor: pointer;
+}
+.candies-products{
+    display: flex;
+    gap: 15px;
+}
+.candies-products::-webkit-scrollbar{
+    display: none;
+}
+.candies-card{
+    min-width: 250px;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    padding: 10px;
+   
+}
+.candies-card img{
+    width: 100%;
+    height: 140px;
+    object-fit: contain;
+}
+.candies-card h4{
+    font-size: 12px;
+    
+    
+}
+.candies-card span{
+    font-size: 13px;
+}
+.candies-price{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  height: 50px;
+}
+.candies-price button{
+    border: 1px solid lightgray;
+    padding: 8px;
+    border-radius: 8px;
+    
+    font-weight: bold;
+    cursor: pointer;
+}

@@ -1,0 +1,56 @@
+.snack{
+    width: 90%;
+    margin: 30px;
+    margin-left: 30px;
+    margin-right: 20px;
+}
+.snack-heading{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.snack-heading p{
+    font-weight: 600;
+    cursor: pointer;
+}
+.snack-products{
+    display: flex;
+    gap: 15px;
+}
+.snack-products::-webkit-scrollbar{
+    display: none;
+}
+.snack-cards{
+    min-width: 250px;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    padding: 10px;
+   
+}
+.snack-cards img{
+    width: 100%;
+    height: 140px;
+    object-fit: contain;
+}
+.snack-cards h4{
+    font-size: 12px;
+    
+    
+}
+.snack-cards span{
+    font-size: 13px;
+}
+.snack-price{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  height: 50px;
+}
+.snack-price button{
+    border: 1px solid lightgray;
+    padding: 8px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}

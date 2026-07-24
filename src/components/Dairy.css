@@ -1,0 +1,57 @@
+.dairy{
+    width: 90%;
+    margin: 30px;
+    margin-left: 30px;
+    margin-right: 20px;
+}
+.dairy-heading{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.dairy-heading p{
+    font-weight: 600;
+    cursor: pointer;
+}
+.dairy-products{
+    display: flex;
+    gap: 15px;
+}
+.dairy-products::-webkit-scrollbar{
+    display: none;
+}
+.card{
+    min-width: 250px;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    padding: 10px;
+   
+}
+.card img{
+    width: 100%;
+    height: 140px;
+    object-fit: contain;
+}
+.card h4{
+    font-size: 12px;
+    
+    
+}
+.card span{
+    font-size: 13px;
+}
+.price{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  height: 50px;
+}
+.price button{
+    border: 1px solid lightgray;
+    padding: 8px;
+    border-radius: 8px;
+    
+    font-weight: bold;
+    cursor: pointer;
+}
